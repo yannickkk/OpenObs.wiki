@@ -1,6 +1,6 @@
 Welcome to the openobs wiki!
 
- 1. Principe de fonctionnement
+ 1. Fonctionnalités
 
 
 
