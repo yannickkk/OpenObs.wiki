@@ -4,10 +4,8 @@
 
 
 # Sommaire
-<a href="http://google.com">http://www.google.com</a>
-1. [Fonctionnalités] (https://github.com/yannickkk/OpenObs/wiki/1.-Fonctionnalit%C3%A9s)  
-2. [Installation] (https://github.com/yannickkk/OpenObs/wiki/2.-Installation)  
-3. [Mise en forme du jeu de données] (https://github.com/yannickkk/OpenObs/wiki/3.-Mise en forme du jeu de données)  
-4. [exemples de jeu de données] (https://github.com/yannickkk/OpenObs/wiki/4.-exemples de jeu de données)  
+1. <a href="https://github.com/yannickkk/OpenObs/wiki/1.-Fonctionalit%C3%A9s" title="Fonctionnalités">Fonctionnalités</a>
+2. <a href="https://github.com/yannickkk/OpenObs/wiki/2.-Installation" title="Installation">Installation</a>
+3. <a href="https://github.com/yannickkk/OpenObs/wiki/3.-Mise en forme du jeu de données" title="Mise en forme du jeu de données">Mise en forme du jeu de données</a>
+4. <a href="https://github.com/yannickkk/OpenObs/wiki/4.-exemples de jeu de données" title="exemples de jeu de données">exemples de jeu de données</a>
 
-<a href="https://github.com/yannickkk/OpenObs/wiki/1.-Fonctionnalit%C3%A9s" title="link to Fonctionnalités">Fonctionnalités</a>
