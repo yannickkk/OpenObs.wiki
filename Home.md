@@ -4,8 +4,8 @@
 
 
 # Sommaire
-1. Fonctionnalités
-2. Installation
-3. Mise en forme du jeu de données
-4. exemples de jeu de données
+1. [Fonctionnalités] (https://github.com/yannickkk/OpenObs/wiki/1.-Fonctionnalit%C3%A9s)  
+2. [Installation] (https://github.com/yannickkk/OpenObs/wiki/2.-Installation)  
+3. [Mise en forme du jeu de données] (https://github.com/yannickkk/OpenObs/wiki/3.-Mise en forme du jeu de données)  
+4. [exemples de jeu de données] (https://github.com/yannickkk/OpenObs/wiki/4.-exemples de jeu de données)  
 
