@@ -1,6 +1,6 @@
  
+![OpenObs_resize](https://user-images.githubusercontent.com/39738426/91442746-9ca20100-e872-11ea-979a-6d4e486fdaa5.png)
 
-![OpenObs_resize](https://user-images.githubusercontent.com/39738426/91442540-4a60e000-e872-11ea-8018-cfdb2d8fc1d6.png)
 
 # Sommaire
 
