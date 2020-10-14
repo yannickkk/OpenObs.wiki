@@ -1,11 +1,3 @@
 Yannick Chaval
 
-CEFS (Comportement et Ecologie de la Faune Sauvage - Wildlife, Behaviour and Ecology Research Unit)
-
-U.R. 0035
-
-Centre Inrae Occitanie-Toulouse
-
-Chemin de Borde Rouge, Auzeville, BP 52627
-
-31326 Castanet-Tolosan Cedex, France.
+![Bloc-Logo-Signature-INRAE](https://user-images.githubusercontent.com/39738426/95969578-3582e080-0e0f-11eb-9ae5-9eeeec24baac.png)
