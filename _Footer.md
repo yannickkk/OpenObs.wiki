@@ -9,5 +9,3 @@ Centre Inrae Occitanie-Toulouse
 Chemin de Borde Rouge, Auzeville, BP 52627
 
 31326 Castanet-Tolosan Cedex, France.
-
-Tél.: 33(0) 5 61 28 51 31
